@@ -43,7 +43,7 @@ hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_s
 
 ---
 
-## 一、ComfyUI 节点参数与工作流指南
+## 使用指南
 
 - **节点名称**：搜索 **`MOSS Ref Fast`**（分类：`MOSS Ref Fast`）
 - **权重位置**：
@@ -56,47 +56,11 @@ hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_s
 | `vae` | 必填 | `flux2-vae_small.safetensors` 或 `moss-image-sft-vae.safetensors` |
 | `image_1` | 必填 | 参考图（角色 / 服装 / 表情 / 画风） |
 | `adapter` | 必填 | 选择 `loras/moss/moss_ref_fast_v2_r64_*.safetensors`（节点自动识别 v2 / TA 格式） |
-| `strength` | `1.0` | 参考强度（`0` = 完全退回原生底模，`1.0` = 训练标准强度） |
+| `strength` | `1.0` | 参考强度（`0` = 完全退回原生底模，`1.0` = 标准强度） |
 | `fidelity` | `1.0` | `cfg > 1` 时的负向分支策略：`1.0` = 仅正向分支读参考（CFG 同步放大参考）；`< 1.0` = 正负分支均读参考（`cfg = 1.0` Turbo 工作流下正分支始终全量读取，无需调整） |
 | `ref_end` | `1.0` | 前多少比例去噪步启用参考（例如 `0.75~0.85` 可在最后 1–2 步退回纯原生高频细节并提速） |
-| `ref_megapixels` | `0.5` | 参考图编码像素面积上限（保持原比例、16 对齐；本批 `0.59 MP` 训练推荐 `0.5 ~ 0.6`） |
+| `ref_megapixels` | `0.5` | 参考图编码像素面积上限（保持原比例、16 对齐，推荐 `0.5 ~ 0.6`） |
 | `cache_ref_kv` | `True` | 跨 Queue 缓存参考 K/V（改提示词、种子、甚至改输出分辨率均无需重编参考图） |
 
 ### 推荐连接顺序（8 步 DMD2 Turbo `cfg=1.0` 工作流）
 `UNETLoader (moss_image_base_int8_convrot)` ➔ `LoraLoaderModelOnly (moss_base_8step_dmd2, strength=1.0)` ➔ **`MOSS Ref Fast`** ➔ `KSampler (steps=8, cfg=1.0, euler, simple)`
-
----
-
-## 二、训练与断点续训命令（`v2` 双流 + `BatchedMuon`）
-
-### 1. 从零启动训练（例如先跑 500 步暂停实测）
-```bat
-D:\ComfyUI-aki-v3\python\python.exe E:\mossRef\train_moss_asym.py ^
-  --prep "E:\mossRef\prep_768" ^
-  --out "E:\mossRef\runs\moss_ref_fast_v2_r64_5ep" ^
-  --export-dir "D:\ComfyUI-aki-v3\ComfyUI\models\loras\moss" ^
-  --base "D:\ComfyUI-aki-v3\ComfyUI\models\diffusion_models\moss_image_base_int8_convrot.safetensors" ^
-  --rank 64 --alpha 64 --epochs 5 --lr 1e-4 --warmup 100 --min-lr-ratio 0.15 ^
-  --caption-dropout 0.5 --h-gap 4.0 --h-jitter 8 --bucket-chunk 32 ^
-  --checkpoint-blocks 39 --compile --ema-decay 0.995 ^
-  --log-every 25 --save-every 500 --stop-at-step 500 ^
-  --name-prefix moss_ref_fast_v2_r64
-```
-
-### 2. 从 `state_latest.pt` 无损接续跑完 5 Epochs
-去掉 `--stop-at-step`（或设为 `0`），加上 `--resume`：
-```bat
-D:\ComfyUI-aki-v3\python\python.exe E:\mossRef\train_moss_asym.py ^
-  --prep "E:\mossRef\prep_768" ^
-  --out "E:\mossRef\runs\moss_ref_fast_v2_r64_5ep" ^
-  --resume "E:\mossRef\runs\moss_ref_fast_v2_r64_5ep\state_latest.pt" ^
-  --export-dir "D:\ComfyUI-aki-v3\ComfyUI\models\loras\moss" ^
-  --base "D:\ComfyUI-aki-v3\ComfyUI\models\diffusion_models\moss_image_base_int8_convrot.safetensors" ^
-  --rank 64 --alpha 64 --epochs 5 --lr 1e-4 --warmup 100 --min-lr-ratio 0.15 ^
-  --caption-dropout 0.5 --h-gap 4.0 --h-jitter 8 --bucket-chunk 32 ^
-  --checkpoint-blocks 39 --compile --ema-decay 0.995 ^
-  --log-every 25 --save-every 500 ^
-  --name-prefix moss_ref_fast_v2_r64
-```
-- **存盘策略**：每 500 步自动更新 `state_latest.pt`，每个 Epoch 在 `models/loras/moss/` 保留 **1 个最低滚动 loss 的 `epNN_best`** 与 **1 个最新步数的 `epNN_latest`**。
-- **实时监控面板**：`http://127.0.0.1:8225`
