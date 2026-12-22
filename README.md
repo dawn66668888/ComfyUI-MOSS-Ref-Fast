@@ -18,9 +18,17 @@
     <td align="center" width="50%"><a href="samples/03-street-fashion.webp"><img src="samples/03-street-fashion.webp" width="360"></a></td>
     <td align="center" width="50%"><a href="samples/04-gaming-home.webp"><img src="samples/04-gaming-home.webp" width="360"></a></td>
   </tr>
+  <tr>
+    <td align="center" width="50%"><a href="samples/05-studio-goggles.webp"><img src="samples/05-studio-goggles.webp" width="360"></a></td>
+    <td align="center" width="50%"><a href="samples/06-pov-high-angle.webp"><img src="samples/06-pov-high-angle.webp" width="360"></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="samples/07-stage-idol.webp"><img src="samples/07-stage-idol.webp" width="360"></a></td>
+    <td align="center" width="50%"><a href="samples/08-studio-twintails.webp"><img src="samples/08-studio-twintails.webp" width="360"></a></td>
+  </tr>
 </table>
 
-<sub>4 张 2×2 预览图，均已内嵌 ComfyUI 工作流（拖进 ComfyUI 可读取）。</sub>
+<sub>8 张预览图（2×2 / 1×4），均已内嵌 ComfyUI 工作流（拖进 ComfyUI 可读取）。</sub>
 
 
 ## 权重 · Weights
