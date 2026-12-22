@@ -1,16 +1,10 @@
-# ComfyUI MOSS Ref Fast — 架构原理、排障记录与使用说明
+# ComfyUI MOSS Ref Fast
 
 > **High-consistency MOSS quick reference: supports photorealistic and anime styles, texture replication, and 8-step acceleration.**
 > **To hell with having thousands of character LoRAs!**
 >
 > **高一致性的 MOSS 快速参考，支持写实、动漫、纹理复刻，8 步加速。**
 > **让几千个角色 LoRA 见鬼去！**
-
-单节点支持 **MOSS-Image（Base / SFT，INT8 ConvRot / BF16，fused / unfused QKV）** 的高速角色/服装/画风参考适配器，兼容 **8 步 `moss_base_8step_dmd2` Turbo（`cfg=1.0`）** 与 **20–28 步标准 CFG 采样**。
-
-节点自动识别并支持两种权重格式：
-1. **`moss-asym-dual/1`（MOSS Ref Fast v2，主力推荐）**：双流分离 LoRA + 共享 Softmax + 非重叠移位 RoPE + 零目标侧 FFN 开销（权重前缀 `moss_ref_fast_v2_*`，位于 `models/loras/moss/`）。
-2. **`TA`（SnapRefMoss 分离 Softmax 格式）**：兼容 `snapref_moss_*` 权重（位于 `models/snapref_moss/`），支持多参考图 `image_1..4` 与遮罩。
 
 ## 示例 · Samples
 
@@ -49,20 +43,7 @@ hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_s
 
 ---
 
-## 一、两种路线直观对比汇总
-
-| 维度 | `MOSS Ref Fast v2` (`moss-asym-dual/1`) | `SnapRefMoss` (`TA`) |
-|---|---|---|
-| 注意力融合 | `[K_self, K_ref]` **共享单次 Softmax**（Flash/Sage 直通） | 原生自注意力 + **额外第二次参考 Softmax** 按 `lam` 相加 |
-| LoRA 拆分 | **`ref` 全层 + `tgt` 仅图像 `(q,k,v,o)` 分离** | `read` 全层 + `draw` 仅图像 `(q,o)` 分离 |
-| 目标侧 FFN | **100% 冻结原生 INT8 融合 `situ`**（绝不背画风） | 100% 冻结原生 INT8 融合 `situ` |
-| 参考图 RoPE | **`h` 轴整体下移出目标网格 + 动态旋转缓存** | 与目标图重叠在 `(0, 0)` |
-| 换姿势肢体稳定性 | **高**（共享 Softmax + 非重叠坐标，无同位置拉扯） | 微调非对齐数据后肢体错误率偏高 |
-| `cfg=1.0` Turbo 兼容 | **原生兼容 `moss_base_8step_dmd2`（8 步 `cfg=1.0`）** | 兼容 |
-
----
-
-## 二、ComfyUI 节点参数与工作流指南
+## 一、ComfyUI 节点参数与工作流指南
 
 - **节点名称**：搜索 **`MOSS Ref Fast`**（分类：`MOSS Ref Fast`）
 - **权重位置**：
@@ -86,7 +67,7 @@ hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_s
 
 ---
 
-## 三、训练与断点续训命令（`v2` 双流 + `BatchedMuon`）
+## 二、训练与断点续训命令（`v2` 双流 + `BatchedMuon`）
 
 ### 1. 从零启动训练（例如先跑 500 步暂停实测）
 ```bat
