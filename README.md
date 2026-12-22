@@ -23,6 +23,17 @@
 <sub>4 张 2×2 预览图，均已内嵌 ComfyUI 工作流（拖进 ComfyUI 可读取）。</sub>
 
 
+## 权重 · Weights
+
+权重不在 GitHub，在 Hugging Face：[dawn6666/ComfyUI-MOSS-Ref-Fast](https://huggingface.co/dawn6666/ComfyUI-MOSS-Ref-Fast)
+
+```bash
+hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_step006500_loss43969.safetensors --local-dir .
+```
+
+下载后放到 `ComfyUI/models/loras/moss/`。
+
+
 ---
 
 ## 一、为什么旧版单套共享 `asym` 在 MOSS 上不生效？（四大底层代码与架构根因）
