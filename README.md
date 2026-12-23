@@ -10,25 +10,32 @@
 
 <table>
   <tr>
-    <td align="center" width="50%"><a href="samples/01-music.webp"><img src="samples/01-music.webp" width="360"></a></td>
-    <td align="center" width="50%"><a href="samples/02-cafe.webp"><img src="samples/02-cafe.webp" width="360"></a></td>
+    <td align="center" width="24%"><a href="samples/01-furry-window.webp"><img src="samples/01-furry-window.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/02-furry-hands-on-hips.webp"><img src="samples/02-furry-hands-on-hips.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/03-anime-hoodie-smile.webp"><img src="samples/03-anime-hoodie-smile.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/04-blonde-portrait.webp"><img src="samples/04-blonde-portrait.webp" width="230"></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><a href="samples/03-street-fashion.webp"><img src="samples/03-street-fashion.webp" width="360"></a></td>
-    <td align="center" width="50%"><a href="samples/04-gaming-home.webp"><img src="samples/04-gaming-home.webp" width="360"></a></td>
+    <td align="center" width="24%"><a href="samples/05-party-hood-cosplay.webp"><img src="samples/05-party-hood-cosplay.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/06-art-studio-cosplay.webp"><img src="samples/06-art-studio-cosplay.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/07-horned-furry-crossed.webp"><img src="samples/07-horned-furry-crossed.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/08-horned-furry-close.webp"><img src="samples/08-horned-furry-close.webp" width="230"></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><a href="samples/05-studio-goggles.webp"><img src="samples/05-studio-goggles.webp" width="360"></a></td>
-    <td align="center" width="50%"><a href="samples/06-pov-high-angle.webp"><img src="samples/06-pov-high-angle.webp" width="360"></a></td>
+    <td align="center" width="24%"><a href="samples/09-sailor-anime.webp"><img src="samples/09-sailor-anime.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/10-anime-warrior.webp"><img src="samples/10-anime-warrior.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/11-selfie-strip.webp"><img src="samples/11-selfie-strip.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/12-travel-strip.webp"><img src="samples/12-travel-strip.webp" width="230"></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><a href="samples/07-stage-idol.webp"><img src="samples/07-stage-idol.webp" width="360"></a></td>
-    <td align="center" width="50%"><a href="samples/08-studio-twintails.webp"><img src="samples/08-studio-twintails.webp" width="360"></a></td>
+    <td align="center" width="24%"><a href="samples/13-music-strip.webp"><img src="samples/13-music-strip.webp" width="230"></a></td>
+    <td align="center" width="24%"><a href="samples/14-robot-izakaya-strip.webp"><img src="samples/14-robot-izakaya-strip.webp" width="230"></a></td>
+    <td width="24%"></td>
+    <td width="24%"></td>
   </tr>
 </table>
 
-<sub>8 张预览图（2×2 / 1×4），均已内嵌 ComfyUI 工作流（拖进 ComfyUI 可读取）。</sub>
-
+<sub>前 10 张为 2×2，左上角是参考原图（标 `原图 · Reference`），其余为生成结果；后 4 张为 1×4，四格均为生成结果。全部内嵌 ComfyUI 工作流（拖进 ComfyUI 可读取）。</sub>
 
 ## 权重 · Weights
 
