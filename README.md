@@ -35,6 +35,9 @@
 权重不在 GitHub，在 Hugging Face：[dawn6666/ComfyUI-MOSS-Ref-Fast](https://huggingface.co/dawn6666/ComfyUI-MOSS-Ref-Fast)
 
 ```bash
+# 最新（step 21000）
+hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep06_latest_step021000_loss50781.safetensors --local-dir .
+# 早一版（ep02 best, step 6500）
 hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_step006500_loss43969.safetensors --local-dir .
 ```
 
