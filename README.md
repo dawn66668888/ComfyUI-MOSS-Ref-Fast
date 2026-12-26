@@ -61,8 +61,13 @@ hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_s
 
 ---
 
-## 使用指南
+## 使用指南 · Usage
 
+> **The reference LoRA is trained on the base model — please use the base model.** The SFT version may cause
+> obvious inconsistencies in facial features.
+>
+> Have other questions? Feel free to share reference/output images (where allowed) and I will test them.
+>
 > **参考模型是基于 base 训练的，请使用 base 模型**，因为 SFT 版本可能会导致面部特征出现明显的不一致。
 >
 > 如果您还有其他疑问，欢迎（在允许的情况下）分享相关图片，我将为您进行测试。
