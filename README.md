@@ -8,41 +8,49 @@
 
 ## 示例 · Samples
 
+<p align="center"><a href="samples/00-overview-20in1.webp"><img src="samples/00-overview-20in1.webp" width="860"></a></p>
+
 <table>
   <tr>
-    <td align="center" width="24%"><a href="samples/01-furry-window.webp"><img src="samples/01-furry-window.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/02-furry-hands-on-hips.webp"><img src="samples/02-furry-hands-on-hips.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/03-anime-hoodie-smile.webp"><img src="samples/03-anime-hoodie-smile.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/04-blonde-portrait.webp"><img src="samples/04-blonde-portrait.webp" width="230"></a></td>
+    <td align="center" width="19%"><a href="samples/01-seaside-dusk.webp"><img src="samples/01-seaside-dusk.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/02-sunset-terrace.webp"><img src="samples/02-sunset-terrace.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/03-green-studio.webp"><img src="samples/03-green-studio.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/04-underwater-weightless.webp"><img src="samples/04-underwater-weightless.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/05-sheer-curtain-light.webp"><img src="samples/05-sheer-curtain-light.webp" width="190"></a></td>
   </tr>
   <tr>
-    <td align="center" width="24%"><a href="samples/05-party-hood-cosplay.webp"><img src="samples/05-party-hood-cosplay.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/06-art-studio-cosplay.webp"><img src="samples/06-art-studio-cosplay.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/07-horned-furry-crossed.webp"><img src="samples/07-horned-furry-crossed.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/08-horned-furry-close.webp"><img src="samples/08-horned-furry-close.webp" width="230"></a></td>
+    <td align="center" width="19%"><a href="samples/06-convenience-store-dusk.webp"><img src="samples/06-convenience-store-dusk.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/07-prank-caught.webp"><img src="samples/07-prank-caught.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/08-autumn-ginkgo.webp"><img src="samples/08-autumn-ginkgo.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/09-gesture-closeup.webp"><img src="samples/09-gesture-closeup.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/10-pink-studio.webp"><img src="samples/10-pink-studio.webp" width="190"></a></td>
   </tr>
   <tr>
-    <td align="center" width="24%"><a href="samples/09-sailor-anime.webp"><img src="samples/09-sailor-anime.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/10-anime-warrior.webp"><img src="samples/10-anime-warrior.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/11-selfie-strip.webp"><img src="samples/11-selfie-strip.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/12-travel-strip.webp"><img src="samples/12-travel-strip.webp" width="230"></a></td>
+    <td align="center" width="19%"><a href="samples/11-warm-streetlights.webp"><img src="samples/11-warm-streetlights.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/12-white-studio.webp"><img src="samples/12-white-studio.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/13-yellow-studio.webp"><img src="samples/13-yellow-studio.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/14-dusk-rooftop.webp"><img src="samples/14-dusk-rooftop.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/15-backlit-sunset.webp"><img src="samples/15-backlit-sunset.webp" width="190"></a></td>
   </tr>
   <tr>
-    <td align="center" width="24%"><a href="samples/13-music-strip.webp"><img src="samples/13-music-strip.webp" width="230"></a></td>
-    <td align="center" width="24%"><a href="samples/14-robot-izakaya-strip.webp"><img src="samples/14-robot-izakaya-strip.webp" width="230"></a></td>
-    <td width="24%"></td>
-    <td width="24%"></td>
+    <td align="center" width="19%"><a href="samples/16-green-studio-2.webp"><img src="samples/16-green-studio-2.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/17-glass-corridor.webp"><img src="samples/17-glass-corridor.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/18-yellow-studio-2.webp"><img src="samples/18-yellow-studio-2.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/19-sheer-curtain-light-2.webp"><img src="samples/19-sheer-curtain-light-2.webp" width="190"></a></td>
+    <td align="center" width="19%"><a href="samples/20-study-lamp.webp"><img src="samples/20-study-lamp.webp" width="190"></a></td>
   </tr>
 </table>
 
-<sub>前 10 张为 2×2，左上角是参考原图（标 `原图 · Reference`），其余为生成结果；后 4 张为 1×4，四格均为生成结果。全部内嵌 ComfyUI 工作流（拖进 ComfyUI 可读取）。</sub>
+<sub>最上面是 20 组合集速览，下面 20 张是单独的 2×2 示例——每张左格是参考原图（标 `参考图 · Reference`），右格是生成结果（标 `效果图 · Output`）。全部内嵌 ComfyUI 工作流（拖进 ComfyUI 可读取）。</sub>
 
 ## 权重 · Weights
 
 权重不在 GitHub，在 Hugging Face：[dawn6666/ComfyUI-MOSS-Ref-Fast](https://huggingface.co/dawn6666/ComfyUI-MOSS-Ref-Fast)
 
 ```bash
-# 最新（step 21000）
+# 最新（ep11 best, step 44810）
+hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep11_best_step044810_loss43050.safetensors --local-dir .
+# ep06（step 21000）
 hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep06_latest_step021000_loss50781.safetensors --local-dir .
 # 早一版（ep02 best, step 6500）
 hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_step006500_loss43969.safetensors --local-dir .
