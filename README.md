@@ -63,6 +63,10 @@ hf download dawn6666/ComfyUI-MOSS-Ref-Fast lora/moss_ref_fast_v2_r64_ep02_best_s
 
 ## 使用指南
 
+> **参考模型是基于 base 训练的，请使用 base 模型**，因为 SFT 版本可能会导致面部特征出现明显的不一致。
+>
+> 如果您还有其他疑问，欢迎（在允许的情况下）分享相关图片，我将为您进行测试。
+
 - **节点名称**：搜索 **`MOSS Ref Fast`**（分类：`MOSS Ref Fast`）
 - **权重位置**：
   - `v2` (`moss-asym-dual/1`)：`D:\ComfyUI-aki-v3\ComfyUI\models\loras\moss\moss_ref_fast_v2_*.safetensors`（下拉框显示为 `loras/moss/...`）
